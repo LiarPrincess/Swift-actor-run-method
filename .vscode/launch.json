@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:swift_actor_testing}",
+      "name": "Debug swift_actor_testing",
+      "target": "swift_actor_testing",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug swift_actor_testing"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:swift_actor_testing}",
+      "name": "Release swift_actor_testing",
+      "target": "swift_actor_testing",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release swift_actor_testing"
+    }
+  ]
+}
